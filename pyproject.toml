@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "infra-study_aws-ecs-cicd-test"
+version = "0.1.0"
+description = "Minimal FastAPI app for ECS CI/CD study"
+authors = ["Saki Hamamura <sakihamamura5@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "0.115.0"
+uvicorn = "0.30.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "8.3.3"
+httpx = "0.27.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
